@@ -8,12 +8,11 @@
 
 ## 目前在做
 
-- 畢業專題：用中職逐球資料，分析投手是否把球投到預定位置
+- 畢業專題：把投手指標 SIERA 搬到中華職棒資料上，檢驗它能不能更準地預測投手隔年的 ERA
 - 準備研究所
 
 ## 公開專案
 
-- [repovet](https://github.com/takowei/repovet)：依賴一個 repo 之前先檢查它是否可信（維護狀態、星數異常、不存在的依賴）
-- [pylsm](https://github.com/takowei/pylsm)：從零實作的 LSM-tree 鍵值儲存引擎，含 MVCC 交易
+- [repovet](https://github.com/takowei/repovet)：依賴一個 repo 之前先檢查它是否可信（維護狀態、不存在的依賴）。2026-12 起停止開發
+- [pylsm](https://github.com/takowei/pylsm)：LSM-tree 鍵值儲存引擎，含 MVCC 交易
 - [pricewatch](https://github.com/takowei/pricewatch)：商品降價通知服務
-- [chain-sec](https://github.com/takowei/chain-sec)：以 Slither 為基礎的智能合約靜態分析
